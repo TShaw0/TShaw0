@@ -29,6 +29,8 @@ Hoping to take:
 - Computer hardware and data science
 - Hardware security and quantum communication
 - Underwater communication: acoustic, optical, and magnetic induction
+- Computer Networks
+- Vehicle Designing
 - Web design
 - Minecraft redstone and the Create mod
 - Dune
